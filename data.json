@@ -1,0 +1,149 @@
+{
+    "students": [
+        {
+            "id": 1001,
+            "name": "ali",
+            "family": "rezaei",
+            "courses": [
+                [
+                    3001,
+                    0
+                ],
+                [
+                    3003,
+                    15.5
+                ],
+                [
+                    3002,
+                    8.5
+                ]
+            ]
+        },
+        {
+            "id": 1002,
+            "name": "reza",
+            "family": "alinia",
+            "courses": [
+                [
+                    3002,
+                    0
+                ],
+                [
+                    3003,
+                    0
+                ],
+                [
+                    3001,
+                    5.75
+                ]
+            ]
+        },
+        {
+            "id": 1003,
+            "name": "parsa",
+            "family": "saber",
+            "courses": [
+                [
+                    3001,
+                    0.0
+                ]
+            ]
+        }
+    ],
+    "teachers": [
+        {
+            "id": 2001,
+            "name": "ahmad",
+            "family": "hassani",
+            "grade": "bsc",
+            "courses": [
+                3001,
+                3002
+            ]
+        },
+        {
+            "id": 2002,
+            "name": "ali",
+            "family": "alipour",
+            "grade": "phd",
+            "courses": [
+                3002,
+                3003
+            ]
+        },
+        {
+            "id": 2003,
+            "name": "reza",
+            "family": "rezaei",
+            "grade": "bsc",
+            "courses": [
+                3001,
+                3003
+            ]
+        },
+        {
+            "id": 2004,
+            "name": "pasha",
+            "family": "ahmadi",
+            "grade": "bsc",
+            "courses": []
+        }
+    ],
+    "courses": [
+        {
+            "id": 3001,
+            "name": "java",
+            "units": 4,
+            "score": 0.0
+        },
+        {
+            "id": 3002,
+            "name": "c#",
+            "units": 3,
+            "score": 0.0
+        },
+        {
+            "id": 3003,
+            "name": "python",
+            "units": 4,
+            "score": 0.0
+        },
+        {
+            "id": 3004,
+            "name": "c++",
+            "units": 2,
+            "score": 0.0
+        }
+    ],
+    "classrooms": [
+        {
+            "id": 4001,
+            "name": "py",
+            "course": 3003,
+            "teacher": 2002,
+            "students": [
+                1002
+            ]
+        },
+        {
+            "id": 4002,
+            "name": "c#",
+            "course": 3002,
+            "teacher": 2001,
+            "students": [
+                1001,
+                1002
+            ]
+        },
+        {
+            "id": 4003,
+            "name": "java",
+            "course": 3001,
+            "teacher": 2003,
+            "students": [
+                1001,
+                1002
+            ]
+        }
+    ]
+}
